@@ -1,0 +1,1 @@
+export default function ScriptPreview({title='THE OPENING THAT HOLDS'}){return <div className="script-preview"><div className="script-top"><span>SC</span><i>Draft 01</i></div><small>YOUTUBE SCRIPT</small><h4>{title}</h4><div className="script-lines"><i/><i/><i className="highlight"/><i/><i/></div><div className="script-note">Keep this promise visible</div></div>}

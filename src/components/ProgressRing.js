@@ -1,0 +1,1 @@
+export default function ProgressRing({value=0,size=92}){const r=38,c=2*Math.PI*r;return <div className="ring" style={{width:size,height:size}}><svg viewBox="0 0 88 88"><circle cx="44" cy="44" r={r}/><circle className="ring-value" cx="44" cy="44" r={r} style={{strokeDasharray:c,strokeDashoffset:c-(value/100)*c}}/></svg><b>{value}%</b></div>}

@@ -1,0 +1,3 @@
+import { modules } from '../data/CourseData';
+import ModuleAccordion from '../components/ModuleAccordion';
+export default function Curriculum(){return <div className="page"><section className="page-hero"><p className="eyebrow">THE COMPLETE PROGRAM</p><h1>Build your writing process, one useful lesson at a time.</h1><p className="lede">Eight modules that take you from the fundamentals of attention to portfolio work you can confidently share.</p><div className="stats"><span><b>8</b> modules</span><span><b>25</b> lessons</span><span><b>Self-paced</b> access</span></div></section><section className="curriculum-list">{modules.map((m,i)=><ModuleAccordion key={m.id} module={m} initial={i===0}/>)}</section></div>}
